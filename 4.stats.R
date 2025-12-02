@@ -13,3 +13,10 @@ df_clean <- df %>%
 pearson <- cor.test(df_clean$population, df_clean$crude_rate, method="pearson")
 spearman <- cor.test(df_clean$population, df_clean$crude_rate, method="spearman")
 
+cor_results <- tibble(
+  test = c("pearson", "spearman"),
+  estimate = c(pearson$estimate, spearman$estimate),
+  p_value = c(pearson$p.value, spearman$p.value)
+)
+
+write_csv(cor_results, "./1.Analysis_output/correlation_results.csv")
