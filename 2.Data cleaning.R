@@ -10,4 +10,4 @@ df_clean <- df %>%
     rate_group = ntile(crude_rate, 4)        
   )
 
-write_csv(df_clean, "analysis_output/cleaned_dataset.csv")
+write_csv(df_clean, "1.Analysis_output/cleaned_dataset.csv")
