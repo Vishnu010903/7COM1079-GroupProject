@@ -18,3 +18,5 @@ model_summary <- tibble(
   r_squared = summary(lm_model)$r.squared,
   p_value = summary(lm_model)$coefficients[2,4]
 )
+
+write_csv(model_summary, "./1.Analysis_output/linear_model_summary.csv")
