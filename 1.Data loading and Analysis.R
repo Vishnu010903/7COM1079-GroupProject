@@ -11,3 +11,5 @@ summary_data <- df_clean %>%
     min_rate = min(crude_rate),
     max_rate = max(crude_rate)
   )
+
+write_csv(summary_data, "./1.Analysis_output/summary_stats.csv")
